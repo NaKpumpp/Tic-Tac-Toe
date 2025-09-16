@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tourney:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"><script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>TIC TAC TOE</title>
+</head>
+<body>
+    <header id="header">
+        <h1 id="title">TIC <p id="tac"> TAC </p> TOE</h1>
+        <nav id="header-nav">
+            <ul id="header-nav-ul">
+                <button id="play-again-btn" class="header-nav-ul-li" type="button">play again</button>
+                <button id="new-game-btn" class="header-nav-ul-li" type="button">new game</button>
+                <button id="clear-game-btn" class="header-nav-ul-li" type="button">clear game</button>
+                <button id="switch-theme-btn" class="header-nav-ul-li" type="button" data-theme="light">switch theme</button>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section id="start-menu">
+            <h2 id="start-menu-title">new game</h2>
+            <form id="game-form">
+
+                <div id="player-1-div" class="player-div">
+                    <label class="player-label" for="playerX-name" id="playerX-label">X</label>
+                    <input id="playerX-name" name="playerX-name" class="player-name" type="text" placeholder="player name   ">
+                    <button id="confirm-btn-X" class="confirm-btn" type="button" data-value="X">confirm</button>
+                </div>
+
+                <div id="player-O-div" class="player-div">
+                    <label class="player-label" for="player2-name">O</label>
+                    <input id="playerO-name" name="player2-name" class="player-name" type="text" placeholder="player name   ">
+                    <button id="confirm-btn-O" class="confirm-btn" type="button" data-value="O">confirm</button>
+                </div>      
+        </form>
+        </section>
+        
+        
+        <section id="game">
+            <input id="turn-display" type="text" disabled>
+            <div id="game-table">
+                <p class="table-block" id="block-11" data-l="1" data-c="1" data-value=""></p>
+                <p class="table-block" id="block-12" data-l="1" data-c="2" data-value=""></p>
+                <p class="table-block" id="block-13" data-l="1" data-c="3" data-value=""></p>
+                <p class="table-block" id="block-21" data-l="2" data-c="1" data-value=""></p>
+                <p class="table-block" id="block-22" data-l="2" data-c="2" data-value=""></p>
+                <p class="table-block" id="block-23" data-l="2" data-c="3" data-value=""></p>
+                <p class="table-block" id="block-31" data-l="3" data-c="1" data-value=""></p>
+                <p class="table-block" id="block-32" data-l="3" data-c="2" data-value=""></p>
+                <p class="table-block" id="block-33" data-l="3" data-c="3" data-value=""></p>
+            </div>
+        </section>
+
+        <section id="winPage">
+            <h2 id="wonText"></h2>
+            <h3 id="score-text">SCORE</h3>
+            <ul id="score-ul">
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; Feito por <a href="https://www.linkedin.com/in/enzo-galego-tod%C3%A3o-304362382/" target="_blank">Enzo Galego Todão</a></p>
+    </footer>
+</body>
+</html>

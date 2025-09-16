@@ -1,0 +1,202 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Tourney", sans-serif ,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 900;
+    color: var(--border-color);
+    background-color: var(--bg-color);
+}
+
+:root{
+    --bg-color: #ebebeb;
+    --red: #cc0000;
+    --border-color: #1f1f1f;
+    --lemon-yelow: hwb(71 34% 0%);
+    --bg-display: hsl(0, 0%, 10%);
+    --small-rem: .5rem;
+    --medium-rem: 1rem;
+    --large-rem: 2rem;
+    --xtra-large-rem: 3.5rem;
+    --giant-rem: 5rem;
+    --char-size: 10rem;
+    --border-radio: 5px;
+
+}
+
+#header{
+    text-align: center;
+    padding: var(--large-rem);
+    box-shadow: 0px .5px 2px var(--border-color);
+    margin-bottom: var(--medium-rem);
+}
+
+#title{
+    justify-content: center;
+    display: flex;
+    gap: .8rem;
+    font-size: var(--giant-rem);
+}
+
+#tac{
+    color: var(--red);
+}
+
+#header-nav{
+    margin-top: var(--medium-rem);
+}
+
+#header-nav-ul{
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+}
+
+.header-nav-ul-li{
+    font-size: var(--medium-rem);
+    padding: var(--small-rem);
+    border: 2px var(--border-color) solid;
+    transition: .25s;
+    cursor: pointer;
+}
+
+.header-nav-ul-li:hover{
+    color: var(--bg-color);
+    background-color: var(--border-color);
+}
+
+#clear-game-btn,
+#play-again-btn{
+    display: none;
+}
+
+#main{
+    max-width: 49rem;
+    min-height: 62vh;
+    margin: 0 auto;
+}
+
+
+#start-menu{
+    text-align: center;
+    display: none;
+    box-shadow: 0px 0px 3px var(--border-color);
+    border-radius: var(--border-radio);
+    background-color: var(--bg-color);
+    padding: var(--large-rem);
+}
+
+#start-menu-title{
+    margin-bottom: var(--medium-rem);
+    font-size: var(--xtra-large-rem);
+}
+
+#game-form{
+    font-size: var(--large-rem);
+    display: flex;
+    justify-content: space-between;
+}
+
+.player-div{
+    display: flex;
+}
+
+.player-label{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+
+#playerX-label{
+    color: var(--red);
+}
+
+.player-name{
+    margin: 0 0 0 1rem;
+    text-align: end;
+    border-radius: var(--border-radio) 0 0 var(--border-radio);
+    border-width: 2px 0 2px 2px;
+}
+
+.confirm-btn,
+.confirmed-btn{
+    border-radius: 0 var(--border-radio) var(--border-radio) 0;
+    border-width: 2px 2px 2px 2px;
+    padding: .5rem .75rem;
+}
+
+#game{
+    margin: var(--large-rem) auto;
+    padding: 3rem;
+    display: none;
+    box-shadow: 0px 0px 3px var(--border-color);
+    border-radius: var(--border-radio);
+}
+
+#turn-display{
+    font-family: "Bitcount Grid Double", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    font-size: 3rem;
+    height: var(--giant-rem);
+    width: 100%;
+    margin-bottom: var(--xtra-large-rem);
+    background-color: var(--bg-display);
+    color: var(--lemon-yelow);
+    text-shadow: 0px 0px 3px var(--lemon-yelow);
+    padding: var(--large-rem);
+}
+
+#game-table{
+    background-color: var(--border-color);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: .5rem;
+
+}
+
+.table-block{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    text-align: center;
+    font-size: var(--char-size);
+    background-color: var(--bg-color);
+    height: 13rem;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.table-block:hover{
+    filter: brightness(.9);
+}
+
+#winPage{
+    display: none;
+    background-color: #1f1f1fff;
+    color:  hwb(71 34% 0%);
+    text-shadow: 0px 0px 3px  hwb(71 34% 0%);
+    padding: var(--large-rem);
+    border: var(--border-color) 3px solid;
+}
+
+.score-li,
+#score-text,
+#wonText{
+    background-color: #1f1f1fff;
+    font-family: "Bitcount Grid Double", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    font-size: 3rem;
+    list-style: none;
+    color:  hwb(71 34% 0%);
+}
+
+footer{
+    margin-top: var(--giant-rem);
+    padding-top: var(--large-rem);
+    height: var(--giant-rem);
+    text-align: center;
+    box-shadow: 0px -.5px 2px var(--border-color);
+    width: 100%;
+}
+
+footer p a {
+    text-decoration: none;
+}
